@@ -1,0 +1,15 @@
+# SimpleAgent 依赖清单
+# 安装方式（国内镜像）：
+#   pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+# LangChain 核心框架
+langchain-core>=0.3.0
+
+# LangChain OpenAI 兼容接口（豆包/火山引擎使用此接口）
+langchain-openai>=0.3.0
+
+# 社区集成（ChatMessageHistory 等）
+langchain-community>=0.3.0
+
+# 环境变量管理（加载 .env 文件）
+python-dotenv>=1.0.0
